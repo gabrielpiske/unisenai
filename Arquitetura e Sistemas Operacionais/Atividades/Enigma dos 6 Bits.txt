@@ -1,0 +1,44 @@
+Objetivo: Compreender a representação de dados alfanuméricos através do sistema binário e simular o processo de codificação e decodificação de mensagens.
+
+Introdução
+Vocês já sabem que os computadores utilizam o sistema binário para processar tudo. Mas como uma letra "A" se torna um monte de zeros e uns? Através de tabelas de codificação (como o ASCII). Hoje, vocês serão os engenheiros e criarão o seu próprio protocolo de comunicação de 6 bits.
+
+Com 6 bits, podemos criar 2^6 = 64 combinações diferentes. Isso é o suficiente para o nosso alfabeto, números e alguns símbolos!
+
+ 
+
+Passo a Passo da Missão
+Fase 1: Construção do Dicionário (A Chave)
+Em duplas, vocês devem preencher uma tabela de codificação. Cada caractere deve corresponder a uma sequência única de 6 bits (ex: 000001, 000010).
+
+Regras da Tabela:
+
+Deve conter as letras de A a Z (maiúsculas).
+
+Deve conter os números de 0 a 9.
+
+Deve conter o caractere ESPAÇO e pelo menos 3 símbolos de pontuação (ex: ?, !, .).
+
+Desafio: Não sigam a ordem lógica óbvia! Misturem as sequências para tornar a mensagem "cifrada".
+
+Fase 2: Codificação da Mensagem
+A dupla deve escrever uma pergunta curta (máximo 5 a 7 palavras) para a outra dupla sobra a disciplina.
+
+Texto Original: "O QUE É UM BROWSER?"
+
+Texto em Binário: Convertam cada letra usando a sua tabela de 6 bits, gerando uma longa sequência de 0s e 1s.
+
+Fase 3: O Intercâmbio e Decifração
+Agora, vocês trocarão suas mensagens com a dupla parceira:
+
+A Mensagem Binária (o código).
+
+A Tabela de Referência (a chave).
+
+Sua tarefa: Decifrar a pergunta da outra dupla e responder a ela utilizando a tabela que ELES criaram.
+
+Fase 4: Decifração da Resposta
+Agora, vocês trocarão suas mensagens com a dupla parceira e decifram a resposta.
+
+Fase 5: Entrega
+Quando terminarem entreguem a folha ao professor.

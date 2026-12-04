@@ -1,0 +1,35 @@
+Converta os seguintes números binários em decimal, octal e hexadecimal?
+
+(a) 10010101₂
+(b) 01101011₂
+(c) 01101111₂
+(d) 11011111₂
+
+Converta os seguintes valores decimais em binário, octal e hexadecimal?
+
+(a) 13₁₀
+(b) 1000₁₀
+(c) 390₁₀
+(d) 2133₁₀
+
+Converta cada número hexadecimal em seu equivalente binário, decimal e octal.
+
+(a) 36₁₆
+(b) 2000₁₆
+(c) ABCD₁₆
+(d) 1204₁₆
+
+Converta cada um dos seguintes números octal em seu equivalente binário, decimal e hexadecimal.
+
+(a) 50₈
+(b) 102₈
+(c) 577₈
+(d) 255₈
+
+Quantos dígitos hexadecimais são necessários para representar números decimais até 20.000?
+
+Quantos nibbles podem ser armazenados em uma palavra de 16 bits?
+
+Quantos bytes são necessários para formar uma palavra de 24 bits?
+
+Como ficaria o endereço de rede 192.168.0.1 em binário?
